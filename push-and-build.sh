@@ -19,5 +19,5 @@ if git diff --cached --quiet; then
 fi
 
 git commit -m "Add weapons mod and JAR build workflow"
-git push -u origin complete-gunschmod +x push-and-build.sh
+git push -u origin complete-guns +x push-and-build.sh
 ./push-and-build.sh

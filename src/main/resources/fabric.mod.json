@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mod1",
+  "version": "${version}",
+  "name": "Mod 1",
+  "description": "Adds four collectible firearm-themed items.",
+  "authors": ["poprostu569-create"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.mod1.Mod1"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
